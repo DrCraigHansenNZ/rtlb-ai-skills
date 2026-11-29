@@ -4,21 +4,25 @@ Source documents that sit behind the skills. Some are **used by a skill** (a cop
 
 You don't need anything in this folder to use the skills. Each skill folder already contains everything it needs.
 
+Every file is marked with who created it:
+
+- **Dr Craig Hansen, Summit Institute:** original work. Credit Dr Craig Hansen, Summit Institute (CC BY 4.0).
+- **Ministry of Education:** official documents, kept unchanged in `original/`, with Markdown versions so AI tools can read them easily. Credit the Ministry of Education (CC BY-NC 4.0).
+
 ## Used by the skills
 
-| File | Used by | How | Licence |
+| File | Created by | Used by | How |
 |---|---|---|---|
-| [Expanded NZC: full resource (Markdown)](expanded-nzc/expanded-nzc-supporting-resource.md) | `expanded-curriculum-accommodations` | A copy is in the skill's `references/` folder. The skill quotes its learning profiles, practices and teaching considerations. | CC BY-NC 4.0, Ministry of Education |
-| | `iep-goal-drafter` | The goal-writing guide points to it when linking IEP goals to the learning profiles | |
-| [Expanded NZC: original PDF](expanded-nzc/original/ENZC-Resource-For-Students-with-Complex-Learning-Needs.pdf) | All of the above | The official source. If the Markdown and the PDF differ, the PDF is correct. | CC BY-NC 4.0, Ministry of Education |
-| [Expanded NZC: web page FAQ (Markdown)](expanded-nzc/expanded-nzc-web-faq.md) | `expanded-curriculum-accommodations`, `iep-goal-drafter` | The source of the FAQ statements the skills quote, for example that IEP reporting should reflect progress toward personalised goals | CC BY-NC 4.0, Ministry of Education |
+| [Expanded NZC: full resource (Markdown)](expanded-nzc/expanded-nzc-supporting-resource.md) | Ministry of Education | `expanded-curriculum-accommodations`, `iep-goal-drafter` | A copy is in the accommodations skill's `references/` folder, and the skill quotes its learning profiles, practices and teaching considerations. The IEP skill points to it when linking goals to the learning profiles. |
+| [Expanded NZC: original PDF](expanded-nzc/original/ENZC-Resource-For-Students-with-Complex-Learning-Needs.pdf) | Ministry of Education | As above | The official source, unchanged. If the Markdown and the PDF differ, the PDF is correct. |
+| [Expanded NZC: web page FAQ (Markdown)](expanded-nzc/expanded-nzc-web-faq.md) | Ministry of Education | `expanded-curriculum-accommodations`, `iep-goal-drafter` | The source of FAQ statements the skills quote, for example that IEP reporting should reflect progress toward personalised goals |
 
 ## Background reference (not used by any skill yet)
 
-| File | What it is | Licence |
+| File | Created by | What it is |
 |---|---|---|
-| [Expanded NZC: information sheet (Markdown)](expanded-nzc/expanded-nzc-info-sheet.md) and [original PDF](expanded-nzc/original/ENZC-Info-sheet.pdf) | A 3-page overview of the ENZC, with FAQs. Useful for explaining the ENZC to colleagues and whānau. | CC BY-NC 4.0, Ministry of Education |
-| [Lesson planning framework](lesson-planning-framework/lesson-planning-framework.md) | A lesson plan structure combining gradual release (I do, We do, You do), curriculum knowledge and practice statements, and OCTA assessment (observations, conversations, tasks, assessment tools). By Dr Craig Hansen. | CC BY 4.0, Dr Craig Hansen, Summit Institute |
+| [Lesson planning framework](lesson-planning-framework/lesson-planning-framework.md) | **Dr Craig Hansen, Summit Institute** | A lesson plan structure from Dr Hansen's analysis of about 30 Ministry of Education example lesson plans, combined with gradual release (I do, We do, You do) and OCTA assessment (observations, conversations, tasks, assessment tools) |
+| [Expanded NZC: information sheet (Markdown)](expanded-nzc/expanded-nzc-info-sheet.md) and [original PDF](expanded-nzc/original/ENZC-Info-sheet.pdf) | Ministry of Education | A 3-page overview of the ENZC, with FAQs. Useful for explaining the ENZC to colleagues and whānau. |
 
 ## Licences in this folder
 

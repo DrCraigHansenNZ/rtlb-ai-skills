@@ -1,6 +1,8 @@
 # Lesson planning framework built on the Ministry of Education's example planning, 2026–2027
 
-> **About this file.** Created by Dr Craig Hansen, Summit Institute, and licensed under CC BY 4.0 like the rest of this repository. It is background reference: none of the current skills use it directly. It describes a lesson-planning structure that draws on the Ministry of Education's example planning. It does not reproduce Ministry text. Converted from a Google Doc in November 2026. Check curriculum names and statements against the latest versions on [Tāhūrangi](https://newzealandcurriculum.tahurangi.education.govt.nz/), because the New Zealand Curriculum is being refreshed in stages.
+> **About this file.** Created by Dr Craig Hansen, Summit Institute, and licensed under CC BY 4.0 like the rest of this repository. Please credit **Dr Craig Hansen, Summit Institute** if you use or adapt it.
+>
+> This framework is Dr Hansen's own research: he analysed about 30 of the Ministry of Education's example lesson plans to identify their common components, and combined them with gradual release of responsibility and OCTA assessment. It is not a Ministry of Education document, and it does not reproduce Ministry text. It is background reference: none of the current skills use it directly. Converted from a Google Doc in November 2026. Check curriculum names and statements against the latest versions on [Tāhūrangi](https://newzealandcurriculum.tahurangi.education.govt.nz/), because the New Zealand Curriculum is being refreshed in stages.
 
 Bringing together the **Gradual Release of Responsibility (I do, We do, You do)** framework, Te Mātaiaho curriculum requirements, and the **OCTA** assessment model produces a complete, research-grounded blueprint for an Aotearoa New Zealand lesson plan.
 

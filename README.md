@@ -59,9 +59,16 @@ Here's part of what `iep-goal-drafter` produced for a fictional Year 5 ākonga (
 
 Every skill has worked examples in its `examples/` folder. All examples use made-up ākonga.
 
-## Tested with
+## Requested by RTLB in these clusters
 
-*To be added by Dr Craig Hansen once the skills have been trialled with RTLB.*
+These skills were requested by RTLB in the following clusters, through a survey run by Summit Institute in 2026:
+
+- RTLB Cluster 6
+- RTLB Cluster 9
+- RTLB Cluster 32
+- Aoraki RTLB Cluster 37
+
+They are based on the tasks RTLB said they would most like help with. This doesn't mean the clusters have tested or endorsed the skills. Please check every output yourself (see the [Disclaimer](DISCLAIMER.md)).
 
 ## Licence and credit
 

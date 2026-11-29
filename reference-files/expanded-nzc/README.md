@@ -36,6 +36,6 @@ The Markdown files were converted from the PDFs so the content is easy to read o
 - The wording is unchanged.
 - Tables are shown as headed lists. In the teaching sequences, each element lists the practices for Learning Profiles 1, 2 and 3, followed by the teaching considerations.
 - Page headers, footers, the cover design and logos are left out.
-- If the Markdown and the PDF ever differ, **the PDF is correct**. Please [open an issue](../../issues) if you spot a difference.
+- If the Markdown and the PDF ever differ, **the PDF is correct**. Please [open an issue](https://github.com/DrCraigHansenNZ/rtlb-ai-skills/issues) if you spot a difference.
 
 This is not an official Ministry version, and Summit Institute is not endorsed by the Ministry of Education.

@@ -4,7 +4,7 @@ Kia ora, and thank you for helping make these skills better for RTLB and the āk
 
 ## Ways to help
 
-- **Report a problem:** a skill gave a poor, inaccurate or unsafe result, or something in the repo is wrong. [Open an issue](../../issues/new/choose) and choose "Report a problem".
+- **Report a problem:** a skill gave a poor, inaccurate or unsafe result, or something in the repo is wrong. [Open an issue](https://github.com/DrCraigHansenNZ/rtlb-ai-skills/issues/new/choose) and choose "Report a problem".
 - **Request a skill:** tell us about a task that takes you a lot of time. Choose "Request a skill".
 - **Suggest an improvement:** better wording, a missing step, a useful template or a te reo Māori correction. Open an issue, or a pull request if you're comfortable with GitHub.
 - **Share how you've used it:** tell us (without any identifying details) how a skill worked in your practice. This helps us improve it, and with your permission we may mention your cluster in the [acknowledgements](ACKNOWLEDGEMENTS.md).

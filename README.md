@@ -37,7 +37,7 @@ Step-by-step instructions: [guides/using-the-skills.md](guides/using-the-skills.
 | [expanded-curriculum-accommodations](skills/expanded-curriculum-accommodations) | Plans learning, adaptations and accommodations using the Expanded New Zealand Curriculum (ENZC) |
 | [transition-and-closure](skills/transition-and-closure) | Drafts transition plans, one-page ākonga profiles and RTLB closure summaries |
 
-More skills are planned, including hui notes, observations, funding applications, resources and communication. Tell us what you'd find most useful by [requesting a skill](../../issues/new/choose).
+More skills are planned, including hui notes, observations, funding applications, resources and communication. Tell us what you'd find most useful by [requesting a skill](https://github.com/DrCraigHansenNZ/rtlb-ai-skills/issues/new/choose).
 
 ### Folders
 
@@ -90,8 +90,8 @@ Please also read the [Disclaimer](DISCLAIMER.md). This is not official Ministry 
 
 Suggestions, corrections and skill requests are very welcome.
 
-- [Report a problem](../../issues/new/choose) if a skill gives a poor or unsafe result, or something is wrong.
-- [Request a skill](../../issues/new/choose) for a task you'd like help with.
+- [Report a problem](https://github.com/DrCraigHansenNZ/rtlb-ai-skills/issues/new/choose) if a skill gives a poor or unsafe result, or something is wrong.
+- [Request a skill](https://github.com/DrCraigHansenNZ/rtlb-ai-skills/issues/new/choose) for a task you'd like help with.
 - See [CONTRIBUTING.md](CONTRIBUTING.md) for how to suggest improvements.
 
 Please never include real ākonga, whānau or staff information in issues.

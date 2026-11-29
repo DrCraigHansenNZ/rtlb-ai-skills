@@ -45,7 +45,7 @@ More skills are planned, including hui notes, observations, funding applications
 |---|---|
 | [`skills/`](skills) | One folder per skill: `SKILL.md`, references, templates, examples, test prompts and a README |
 | [`guides/`](guides) | [Privacy and safe use](guides/privacy-and-safe-use.md), [te ao Māori and cultural guide](guides/te-ao-maori-and-cultural-guide.md), [using the skills](guides/using-the-skills.md) |
-| [`curriculum/`](curriculum) | Curriculum documents the skills use. Currently the [Expanded New Zealand Curriculum](curriculum/expanded-nzc), as the original PDF plus an easy-to-read Markdown version |
+| [`reference-files/`](reference-files) | Source documents behind the skills, such as the Ministry of Education's [Expanded New Zealand Curriculum](reference-files/expanded-nzc) (original PDFs plus easy-to-read Markdown) and a lesson planning framework. The [index](reference-files/README.md) shows which files each skill uses and which are background reference only. |
 
 ## Example output
 
@@ -73,7 +73,7 @@ Created by Dr Craig Hansen, Summit Institute ([summitinstitute.ac.nz](https://su
 
 See [LICENSE](LICENSE) for the full terms.
 
-**Exception:** the Expanded New Zealand Curriculum files (in [`curriculum/expanded-nzc/`](curriculum/expanded-nzc) and copied into the `expanded-curriculum-accommodations` skill) are © Crown copyright, Ministry of Education, and licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). They may be reused for non-commercial purposes only, with credit to the Ministry of Education.
+**Exception:** the Expanded New Zealand Curriculum files (in [`reference-files/expanded-nzc/`](reference-files/expanded-nzc) and copied into the `expanded-curriculum-accommodations` skill) are © Crown copyright, Ministry of Education, and licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). They may be reused for non-commercial purposes only, with credit to the Ministry of Education.
 
 To cite this repository, use the **Cite this repository** button on GitHub (from [CITATION.cff](CITATION.cff)).
 

@@ -59,3 +59,7 @@ Paste the contents of `SKILL.md` at the start of a new chat, then your request. 
 ## Updating a skill
 
 When a new version is released, check the [CHANGELOG](../CHANGELOG.md), download the new files, and upload or paste them again in place of the old version.
+
+---
+
+*Created by Dr Craig Hansen, Summit Institute (summitinstitute.ac.nz). Licensed under CC BY 4.0.*

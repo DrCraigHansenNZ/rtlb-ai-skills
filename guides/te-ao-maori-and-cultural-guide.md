@@ -62,3 +62,7 @@ The same principles apply to Pacific ākonga and whānau and to all cultures and
 | Te Tiriti o Waitangi | the Treaty of Waitangi |
 | Te Marautanga o Aotearoa | the national curriculum for Māori-medium schooling |
 | Tāhūrangi | the Ministry of Education's online curriculum resource site |
+
+---
+
+*Created by Dr Craig Hansen, Summit Institute (summitinstitute.ac.nz). Licensed under CC BY 4.0.*

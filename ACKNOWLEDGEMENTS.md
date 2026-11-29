@@ -10,4 +10,4 @@ Contributors and clusters are named here only with their permission.
 
 ## Sources
 
-- Ministry of Education. (2026). *Expanded New Zealand Curriculum: Supporting Resource for Students with Complex Learning Needs.* © Crown copyright, licensed under CC BY-NC 4.0. Co-developed by the Specialist Education Principals' Association of New Zealand (SEPAnz) and the Ministry of Education. See [curriculum/expanded-nzc/](curriculum/expanded-nzc/README.md).
+- Ministry of Education. (2026). *Expanded New Zealand Curriculum: Supporting Resource for Students with Complex Learning Needs.* © Crown copyright, licensed under CC BY-NC 4.0. Co-developed by the Specialist Education Principals' Association of New Zealand (SEPAnz) and the Ministry of Education. See [reference-files/expanded-nzc/](reference-files/expanded-nzc/README.md).

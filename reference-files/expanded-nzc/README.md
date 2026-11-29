@@ -2,7 +2,7 @@
 
 This folder holds a copy of the Ministry of Education's **Expanded New Zealand Curriculum: Supporting Resource for Students with Complex Learning Needs** (February 2026), plus Markdown versions that are easy to read and search.
 
-The ENZC is used alongside the NZC English and Mathematics and Statistics learning areas, for students with complex learning needs in Years 0–13. It has three learning profiles, knowledge connectors, teaching sequences and teaching considerations. The `expanded-curriculum-accommodations` skill in this repo uses it, and the other goals and plans skills refer to it.
+The ENZC is used alongside the NZC English and Mathematics and Statistics learning areas, for students with complex learning needs in Years 0–13. It has three learning profiles, knowledge connectors, teaching sequences and teaching considerations. The `expanded-curriculum-accommodations` skill uses it (a copy is in the skill's `references/` folder), and `iep-goal-drafter` refers to it. See the [reference files index](../README.md) for which skill uses which file.
 
 ## What's here
 
@@ -12,6 +12,7 @@ The ENZC is used alongside the NZC English and Mathematics and Statistics learni
 | [original/ENZC-Info-sheet.pdf](original/ENZC-Info-sheet.pdf) | The original 3-page information sheet, unchanged |
 | [expanded-nzc-supporting-resource.md](expanded-nzc-supporting-resource.md) | Markdown version of the full resource |
 | [expanded-nzc-info-sheet.md](expanded-nzc-info-sheet.md) | Markdown version of the information sheet |
+| [expanded-nzc-web-faq.md](expanded-nzc-web-faq.md) | The FAQs from the Tāhūrangi web page (not in the PDF) |
 
 The official page is on Tāhūrangi: [Expanded NZC – For Students with Complex Learning Needs](https://newzealandcurriculum.tahurangi.education.govt.nz/expanded-nzc---for-students-with-complex-learning-needs/5637323077.p). Always check there for the latest version. This copy was taken in November 2026.
 

@@ -57,7 +57,7 @@ Check every goal:
 
 - **The New Zealand Curriculum (NZC).** Name the learning area and, where useful, the phase (for example English, Phase 2, Years 4–6). The NZC is being refreshed in stages, so check the current learning-area documents on Tāhūrangi.
 - **Key competencies.** Social, self-management and participation goals often link to key competencies, such as managing self, relating to others, and participating and contributing. Check current NZC terminology.
-- **Expanded New Zealand Curriculum (ENZC).** For ākonga with complex learning needs, the ENZC gives three learning profiles and teaching sequences for English and Mathematics and Statistics. Profiles are not fixed labels, and an ākonga may show features of more than one. The ENZC FAQ says that for students with Individual Education Plans, reporting should reflect progress toward those personalised goals. The full resource is in this repo's `curriculum/expanded-nzc/` folder. The `expanded-curriculum-accommodations` skill goes deeper.
+- **Expanded New Zealand Curriculum (ENZC).** For ākonga with complex learning needs, the ENZC gives three learning profiles and teaching sequences for English and Mathematics and Statistics. Profiles are not fixed labels, and an ākonga may show features of more than one. The ENZC FAQ says that for students with Individual Education Plans, reporting should reflect progress toward those personalised goals. The full resource is in this repo's `reference-files/expanded-nzc/` folder. The `expanded-curriculum-accommodations` skill goes deeper.
 - **Te Marautanga o Aotearoa.** For ākonga in Māori-medium settings, link to Te Marautanga o Aotearoa and work with the kura and whānau on goals.
 
 ## Kinds of progress

@@ -1,6 +1,6 @@
 <!--
 This Markdown file is a text conversion of a Ministry of Education publication.
-It is NOT covered by this repository's CC BY 4.0 licence. See curriculum/expanded-nzc/README.md in the rtlb-ai-skills repository.
+It is NOT covered by this repository's CC BY 4.0 licence. See reference-files/expanded-nzc/README.md in the rtlb-ai-skills repository.
 -->
 
 # Expanded New Zealand Curriculum: Supporting Resource for Students with Complex Learning Needs
@@ -9,7 +9,7 @@ It is NOT covered by this repository's CC BY 4.0 licence. See curriculum/expande
 
 > **Source and licence.** © Crown copyright, Ministry of Education. Licensed under [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/), as stated on the [Tāhūrangi copyright page](https://newzealandcurriculum.tahurangi.education.govt.nz/copyright). Original web page: [Expanded NZC – For Students with Complex Learning Needs](https://newzealandcurriculum.tahurangi.education.govt.nz/expanded-nzc---for-students-with-complex-learning-needs/5637323077.p) on Tāhūrangi.
 >
-> **Changes made.** Converted from the original PDF ([original/ENZC-Resource-For-Students-with-Complex-Learning-Needs.pdf](https://github.com/DrCraigHansenNZ/rtlb-ai-skills/blob/main/curriculum/expanded-nzc/original/ENZC-Resource-For-Students-with-Complex-Learning-Needs.pdf)) to Markdown by Summit Institute, so it is easier to read and search. The wording is unchanged. The layout is changed: tables are shown as headed lists, page headers and footers are removed, and the Ministry logo and cover design are not reproduced. If anything here differs from the PDF, the PDF is correct. This is not an official Ministry version.
+> **Changes made.** Converted from the original PDF ([original/ENZC-Resource-For-Students-with-Complex-Learning-Needs.pdf](https://github.com/DrCraigHansenNZ/rtlb-ai-skills/blob/main/reference-files/expanded-nzc/original/ENZC-Resource-For-Students-with-Complex-Learning-Needs.pdf)) to Markdown by Summit Institute, so it is easier to read and search. The wording is unchanged. The layout is changed: tables are shown as headed lists, page headers and footers are removed, and the Ministry logo and cover design are not reproduced. If anything here differs from the PDF, the PDF is correct. This is not an official Ministry version.
 
 ## Purpose
 

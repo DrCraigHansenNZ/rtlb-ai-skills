@@ -34,9 +34,11 @@ See [examples/example-satellite-class-plan.md](examples/example-satellite-class-
 
 ## Licence note
 
-The skill's own files are CC BY 4.0 (Dr Craig Hansen, Summit Institute). One exception: `references/expanded-nzc-supporting-resource.md` is a Markdown copy of the Ministry of Education's resource, © Crown copyright, licensed under **CC BY-NC 4.0** (non-commercial use, credit the Ministry). See [curriculum/expanded-nzc/](../../curriculum/expanded-nzc/README.md).
+The skill's own files are CC BY 4.0 (Dr Craig Hansen, Summit Institute). One exception: `references/expanded-nzc-supporting-resource.md` is a Markdown copy of the Ministry of Education's resource, © Crown copyright, licensed under **CC BY-NC 4.0** (non-commercial use, credit the Ministry). See [reference-files/expanded-nzc/](../../reference-files/expanded-nzc/README.md).
 
 ## Files
+
+**Reference files:** this skill uses the [Expanded NZC](../../reference-files/expanded-nzc/README.md) (full resource and web FAQ). A copy of the full resource is already in `references/`. See the [reference files index](../../reference-files/README.md).
 
 | Path | What it is |
 |---|---|

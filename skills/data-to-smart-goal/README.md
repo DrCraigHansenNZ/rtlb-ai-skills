@@ -34,6 +34,8 @@ Worked examples: [frequency data](examples/example-frequency-data-to-goal.md) ·
 
 ## Files
 
+**Reference files:** this skill is self-contained and doesn't use any files from [`reference-files/`](../../reference-files/README.md).
+
 | Path | What it is |
 |---|---|
 | `SKILL.md` | The skill instructions |

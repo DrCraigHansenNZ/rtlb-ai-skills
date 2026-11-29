@@ -90,3 +90,7 @@ If the information suggests a safety concern (risk of harm, abuse or neglect), d
 - `references/goal-writing-guide.md`: what makes a good IEP goal, a quality checklist, curriculum links and wording banks
 - `templates/iep-goal-template.md`: the output format
 - `examples/example-year-5-iep-goals.md`: a worked example with a fictional ākonga
+
+---
+
+*Created by Dr Craig Hansen, Summit Institute (summitinstitute.ac.nz). Licensed under CC BY 4.0.*

@@ -97,3 +97,7 @@ If the information suggests a safety or wellbeing concern, don't plan for it. Te
 - `references/adaptations-and-accommodations-menu.md`: practical supports grouped by the ENZC access headings
 - `templates/enzc-learning-and-accommodation-plan.md`: the output format
 - `examples/example-satellite-class-plan.md`: a worked example with a fictional ākonga
+
+---
+
+*Created by Dr Craig Hansen, Summit Institute (summitinstitute.ac.nz). Licensed under CC BY 4.0.*

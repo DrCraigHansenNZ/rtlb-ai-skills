@@ -72,3 +72,7 @@ If the notes suggest a safety concern, an unresolved risk, or a disclosure, don'
 - `templates/closure-summary-template.md`
 - `examples/example-year-8-to-9-transition.md`: a worked transition example
 - `examples/example-closure-summary.md`: a worked closure example
+
+---
+
+*Created by Dr Craig Hansen, Summit Institute (summitinstitute.ac.nz). Licensed under CC BY 4.0.*

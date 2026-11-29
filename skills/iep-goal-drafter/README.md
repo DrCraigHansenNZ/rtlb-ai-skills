@@ -36,6 +36,8 @@ See [examples/example-year-5-iep-goals.md](examples/example-year-5-iep-goals.md)
 
 ## Files
 
+**Reference files:** this skill is self-contained. It points to the [Expanded NZC](../../reference-files/expanded-nzc/README.md) when goals link to the ENZC learning profiles. See the [reference files index](../../reference-files/README.md).
+
 | Path | What it is |
 |---|---|
 | `SKILL.md` | The skill instructions |

@@ -34,6 +34,8 @@ Worked examples: [Year 8 to 9 transition](examples/example-year-8-to-9-transitio
 
 ## Files
 
+**Reference files:** this skill is self-contained and doesn't use any files from [`reference-files/`](../../reference-files/README.md).
+
 | Path | What it is |
 |---|---|
 | `SKILL.md` | The skill instructions |

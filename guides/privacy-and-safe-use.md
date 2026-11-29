@@ -70,3 +70,7 @@ AI tools can make mistakes, invent details or misread data. You are professional
 - [Privacy Commissioner: Privacy Act 2020](https://www.privacy.org.nz/privacy-act-2020/)
 - Your school or cluster's privacy policy and AI guidelines
 - Ministry of Education guidance on using AI in schools, on the Ministry's websites
+
+---
+
+*Created by Dr Craig Hansen, Summit Institute (summitinstitute.ac.nz). Licensed under CC BY 4.0.*

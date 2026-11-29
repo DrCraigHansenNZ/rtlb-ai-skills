@@ -84,3 +84,7 @@ If the data or notes suggest a safety or wellbeing concern (risk of harm, abuse 
 - `templates/smart-goal-template.md`: the output format, plus a blank tally sheet
 - `examples/example-frequency-data-to-goal.md`: a worked behaviour example
 - `examples/example-reading-data-to-goal.md`: a worked literacy example
+
+---
+
+*Created by Dr Craig Hansen, Summit Institute (summitinstitute.ac.nz). Licensed under CC BY 4.0.*

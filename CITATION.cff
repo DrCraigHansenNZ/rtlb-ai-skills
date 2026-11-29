@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use or adapt these resources, please cite them as below."
+type: software
+title: "RTLB AI Skills"
+abstract: "Free AI skills and guides for Resource Teachers: Learning and Behaviour (RTLB) in Aotearoa New Zealand, for Claude, ChatGPT and Gemini."
+authors:
+  - family-names: Hansen
+    given-names: Craig
+    affiliation: Summit Institute
+version: 0.1.0
+date-released: 2026-11-29
+license: CC-BY-4.0
+repository-code: "https://github.com/DrCraigHansenNZ/rtlb-ai-skills"
+url: "https://summitinstitute.ac.nz"
+keywords:
+  - RTLB
+  - ai-in-education
+  - new-zealand
+  - claude-skills
+  - inclusive-education
+  - individual-education-plan
